@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/static/css/main.4d9eafa1.css",
-    "main.js": "/static/js/main.5f0b025d.js",
-    "static/js/453.dc388c65.chunk.js": "/static/js/453.dc388c65.chunk.js",
-    "index.html": "/index.html",
-    "main.4d9eafa1.css.map": "/static/css/main.4d9eafa1.css.map",
-    "main.5f0b025d.js.map": "/static/js/main.5f0b025d.js.map",
-    "453.dc388c65.chunk.js.map": "/static/js/453.dc388c65.chunk.js.map"
+    "main.css": "/DnD-Game/static/css/main.4d9eafa1.css",
+    "main.js": "/DnD-Game/static/js/main.251a7044.js",
+    "static/js/453.dc388c65.chunk.js": "/DnD-Game/static/js/453.dc388c65.chunk.js",
+    "index.html": "/DnD-Game/index.html",
+    "main.4d9eafa1.css.map": "/DnD-Game/static/css/main.4d9eafa1.css.map",
+    "main.251a7044.js.map": "/DnD-Game/static/js/main.251a7044.js.map",
+    "453.dc388c65.chunk.js.map": "/DnD-Game/static/js/453.dc388c65.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.4d9eafa1.css",
-    "static/js/main.5f0b025d.js"
+    "static/js/main.251a7044.js"
   ]
 }
